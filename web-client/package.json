@@ -1,0 +1,8 @@
+{
+  "name": "arise-care-vr-web-client",
+  "version": "1.0.0",
+  "description": "Embedded 3D Multiplayer Wellbeing Client for ARISE Care",
+  "scripts": {
+    "start": "npx serve -l 8080 ."
+  }
+}

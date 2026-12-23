@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>ARISE Care VR - Immersive Student Wellbeing Sanctuary</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 3D WebGL Canvas Container -->
+  <div id="canvas-container"></div>
+
+  <!-- Center Reticle Crosshair -->
+  <div id="crosshair"></div>
+
+  <!-- Top-Left Branding & Room Status -->
+  <header class="hud-header">
+    <div>
+      <h1>ARISE Care VR</h1>
+      <p style="font-size: 11px; color: #5a7362;">Virtual Student Wellbeing & Therapy Sanctuary</p>
+    </div>
+    <span class="room-badge" id="room-phase-tag">Circle Gathering</span>
+  </header>
+
+  <!-- Top-Right Guided Breathing Widget -->
+  <div id="breathing-widget">
+    <div class="title">Mindful Breathing</div>
+    <div class="phase-text" id="phase-label">Inhale (4s)</div>
+    <div class="timer-bar-container">
+      <div class="timer-bar" id="timer-bar"></div>
+    </div>
+  </div>
+
+  <!-- Side Panel: Participants Roster & Local Chat -->
+  <aside id="side-panel">
+    <div class="panel-header">
+      <span>Circle Roster <span id="roster-count">(1/8)</span></span>
+      <span style="font-size: 10px; color: #718096;">Max 8</span>
+    </div>
+    <ul id="roster-list">
+      <!-- Populated by networking.js -->
+    </ul>
+    <div id="chat-log">
+      <div class="chat-msg" style="color: #718096; font-style: italic;">
+        Welcome to your wellbeing space. Microphones and chat are peer-supported.
+      </div>
+    </div>
+    <div class="chat-input-row">
+      <input type="text" id="chat-input" placeholder="Type a reflection..." maxlength="140">
+      <button id="chat-send">Send</button>
+    </div>
+  </aside>
+
+  <!-- Bottom Interaction Prompt -->
+  <div id="interaction-prompt">[E] Interact</div>
+
+  <!-- Dialogue Modal for NPC Conversations -->
+  <div id="dialogue-modal">
+    <div class="speaker-tag" id="dialogue-speaker">[AI Guide] Aria</div>
+    <div class="dialogue-content" id="dialogue-text">
+      Welcome to ARISE Care! Find a comfortable seat or explore the breathing garden.
+    </div>
+    <div class="close-hint">Press E or Click to continue</div>
+  </div>
+
+  <!-- Bottom Toolbar Controls -->
+  <nav class="hud-controls">
+    <button class="btn-control" id="btn-hand">✋ Raise Hand</button>
+    <button class="btn-control" id="btn-mute">🎙️ Mute</button>
+    <button class="btn-control" id="btn-breathing">🌬️ Pattern: Box 4-4-4-4</button>
+    <button class="btn-control vr-mode" id="btn-vr">🥽 Enter VR</button>
+    <button class="btn-control danger" id="btn-leave">🚪 Leave Room</button>
+  </nav>
+
+  <!-- Controls Hint Footer -->
+  <div id="instructions-hint">
+    Click anywhere to look around | WASD to move | E to interact
+  </div>
+
+  <!-- Local Offline Scripts -->
+  <script src="js/three.min.js"></script>
+  <script src="js/breathing-orb.js"></script>
+  <script src="js/npcs.js"></script>
+  <script src="js/environment.js"></script>
+  <script src="js/networking.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

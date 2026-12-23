@@ -1,0 +1,9 @@
+{
+  "name": "arise-care-vr-backend-mock",
+  "version": "1.0.0",
+  "description": "Mock API server for ARISE Care VR testing and fallback",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "arise-care-vr-multiplayer-server",
+  "version": "1.0.0",
+  "description": "Authoritative Real-Time Multiplayer Server for ARISE Care VR Wellbeing Space",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node ../tests/multiplayer.test.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
